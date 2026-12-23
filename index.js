@@ -45,6 +45,8 @@ const RULES = [
   "If a detail is missing, leave it out, or use a short placeholder in square brackets such as [Company name].",
   "Plain text only: no markdown symbols like ** or #.",
   "If a job posting is given, match its wording and keywords where they truthfully fit the candidate, so resume-screening software finds them.",
+  "Bullet points: start with a strong action verb, past tense for past jobs and present tense for a current job, no period at the end.",
+  "Turn each fact the candidate gives into a full, specific bullet, and round them out with the standard duties of that role, described in general terms. Never add numbers, results or awards the candidate didn't give.",
 ].join(" ");
 
 function checkOrigin(req, res) {
